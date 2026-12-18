@@ -1,15 +1,15 @@
 {
-  "name": "week3-crud-api-",
+  "name": "week3-crud-todo-api",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Abraham-78",
   "license": "ISC",
-  "description": "",
+  "description": "Week 3 CRUD Todo API built with Express",
   "dependencies": {
     "express": "^5.1.0"
   },
